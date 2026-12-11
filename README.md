@@ -4,9 +4,9 @@
 Explore the Kaggle Online Retail dataset, create eight charts, and explain the business insights.
 
 ## Input data
-Copy `cleaned_online_retail.csv` from your previous data-cleaning project into this project's `data/` folder.
-If you do not have it, place the original Kaggle CSV there as `online_retail.csv`.
-The dataset itself is not included in this ZIP.
+The supplied Online Retail dataset is included as `data/data.csv`. The script also accepts
+`cleaned_online_retail.csv` or `online_retail.csv` in the `data/` folder. It reads UTF-8
+files and falls back to Windows-1252 encoding when needed.
 
 ## Setup (VS Code / Windows)
 ```powershell

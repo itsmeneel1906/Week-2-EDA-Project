@@ -1,0 +1,1 @@
+Eight chart PNGs are generated here by python src/eda.py.\n
